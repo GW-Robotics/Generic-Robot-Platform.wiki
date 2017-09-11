@@ -1,4 +1,4 @@
-1. [Start Here](./Start-Here)
+1. **[Start Here](./Home)**
 2. [The Task](./The-Task)
 3. [Mechanical Design](./Mechanical-Design)
 4. [Electrical Design](./Electrical-Design)
