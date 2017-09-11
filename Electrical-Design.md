@@ -8,9 +8,9 @@ The electrical design team must consider the following:
 - Wire management
 - Overheating
 
+# Discussion
 Let's break each of these things down for designing the demobot into a few questions.
 
-# Discussion
 ## Power Consumption and Distribution
 What are the most power-hungry parts of the robot?
 
