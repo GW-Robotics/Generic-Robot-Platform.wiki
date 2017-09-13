@@ -10,3 +10,5 @@ There are a few "sub-teams" in robotics:
 - Software
 
 Don't worry if you are interested in one thing now, but are interested in something later. You are free to revisit this project at any time and learn the other areas.
+
+[Next Page](https://github.com/GW-Robotics/Demobot/wiki/The-Task)
