@@ -7,3 +7,13 @@ Here are a few things to consider:
 - Where can I make cost-saving sacrifices?
 
 Now that you have an idea of what the objective for this robot is, it is time to divide into sub-teams.
+
+[Mechanical Design](../Mechanical-Design/)
+
+[Mechanical Fabrication](../Mechanical-Fabrication/)
+
+[Electrical Design](../Electrical-Design/)
+
+[Electrical Fabrication](../Electrical-Fabrication/)
+
+[Software](../Software/)
