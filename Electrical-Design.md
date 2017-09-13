@@ -1,12 +1,6 @@
 The purpose of electrical design is to give the robot the components it needs to be more than just a paperweight.
 
 The electrical design team must consider the following:
-- Power consumption and distribution
-- Sensors the robot needs to do its task
-- Support components for actuators (motor controllers, etc)
-- What microprocessor to use
-- Wire management
-- Overheating
 
 # Discussion
 Let's break each of these things down for designing the demobot into a few questions.
