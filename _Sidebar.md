@@ -9,4 +9,4 @@ Students
 8. [Some Assembly Required...](Assembly)
 
 Educators
-1. [Bill of Materials](BOM)
+1. [Bill of Materials](Bill-of-Materials)
