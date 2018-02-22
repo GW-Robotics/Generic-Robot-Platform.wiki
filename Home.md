@@ -1,4 +1,4 @@
-Welcome to the Demobot wiki!
+Welcome to the Generic Robot Platform wiki!
 
 If you are visiting this, you are most likely here to learn (or teach) about robotics. Before you begin, first, think about what you want to do with robotics.
 
