@@ -18,6 +18,6 @@ Part                                    | Quantity
 Part                                                        | Quantity
 ------------------------------------------------------------|---------
 [Base](../blob/master/CAD/Base.STL)                         | 2
-[Low Rider Caster]("../blob/master/CAD/Low Rider Caster.STL") | 1
+[Low Rider Caster](../blob/master/CAD/Low-Rider-Caster.STL) | 1
 
 # Online Store-Bought
