@@ -1,5 +1,8 @@
 Welcome to the Generic Robot Platform wiki!
 
+The goal of this project is to make introductory robotics education as simple as possible. This is done by providing an easy-to-print robot and using other parts that can be bought online. A curriculum is also provided with this kit that will hopefully introduce as many basic robotics concepts as possible.
+
+# For Students
 If you are visiting this, you are most likely here to learn (or teach) about robotics. Before you begin, first, think about what you want to do with robotics.
 
 There are a few "sub-teams" in robotics:
