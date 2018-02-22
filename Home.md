@@ -11,9 +11,9 @@ There are a few "sub-teams" in robotics:
 
 Don't worry if you are interested in one thing now, but are interested in something later. You are free to revisit this project at any time and learn the other areas.
 
-[Next Page](https://github.com/GW-Robotics/Demobot/wiki/The-Task)
+[Next Page](GW-Robotics/Demobot/wiki/The-Task)
 
 # For Educators
 If you are looking to use GRP for teaching robotics, you may be more interested in these links.
 
-- [Bill of Materials](/BOM)
+- [Bill of Materials](GW-Robotics/Generic-Robot-Platform/wiki/BOM)
