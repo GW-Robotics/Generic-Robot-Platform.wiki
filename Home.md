@@ -16,4 +16,4 @@ Don't worry if you are interested in one thing now, but are interested in someth
 # For Educators
 If you are looking to use GRP for teaching robotics, you may be more interested in these links.
 
-- [Bill of Materials](BOM)
+- [Bill of Materials](Bill-of-Materials)
