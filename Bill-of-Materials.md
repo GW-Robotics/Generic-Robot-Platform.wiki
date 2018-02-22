@@ -5,19 +5,19 @@ The decision to only use these types of parts is to allow the GRP to be as acces
 There are two main robot configurations: "Basic" and "Low Rider". The parts list for both are listed in full.
 
 # 3D Printed Parts
-The part name of each part correlates to its file name in the [CAD directory](../CAD).
+The part name of each part correlates to its file name in the [CAD directory](../tree/master/CAD).
 
 ## Basic
-Part   | Quantity
--------|---------
-Base   | 1
-Caster | 1
-Stack  | 1
+Part                                    | Quantity
+----------------------------------------|---------
+[Base](../blob/master/CAD/Base.STL)     | 1
+[Caster](../blob/master/CAD/Caster.STL) | 1
+[Stack](../blob/master/CAD/Stack.STL)   | 1
 
 ## Low Rider
-Part             | Quantity
------------------|---------
-Base             | 2
-Low Rider Caster | 1
+Part                                                        | Quantity
+------------------------------------------------------------|---------
+[Base](../blob/master/CAD/Base.STL)                         | 2
+[Low Rider Caster](../blob/master/CAD/Low Rider Caster.STL) | 1
 
 # Online Store-Bought
