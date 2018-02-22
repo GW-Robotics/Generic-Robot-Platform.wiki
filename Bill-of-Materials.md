@@ -21,3 +21,21 @@ Part                                                        | Quantity
 [Low Rider Caster](../blob/master/CAD/Low-Rider-Caster.STL) | 1
 
 # Online Store-Bought
+Part                      | Quantity
+--------------------------|---------
+Toy Gear Motor            | 2
+Toy Wheel                 | 2
+Arduino Nano              | 1
+TB6612FNG Motor Driver    | 1
+400 Tie-Points Breadboard | 1
+2S Lipo Battery           | 1
+
+# Possibly Needed Parts
+These are parts that need to be bought, but may already be owned.
+
+Part               | Quantity
+-------------------|---------
+Jumper Wires       | A lot
+Male Header Pins   | A lot
+Lipo Charger       | 1
+Connector for Lipo | 1
