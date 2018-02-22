@@ -1,1 +1,1 @@
-Written By GW Robotics, 2017
+Copyright [Nam Tran](https://github.com/omn0mn0m), 2018
