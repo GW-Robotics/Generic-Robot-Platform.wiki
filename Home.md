@@ -3,6 +3,7 @@ The goal of the Generic Robot Platform (GRP) is to make introductory robotics ed
 # For Sumo Robot Contest
 The following links are related to making a sumo robot.
 
+- [Assembly](./Assembly)
 
 # For Students
 A curriculum has been written as a step-by-step introduction to the various aspects of robotics. These pages do not provide deeply technical details for the GRP, but rather provide a brief overview to be explored further in the future.
